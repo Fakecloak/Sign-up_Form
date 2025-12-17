@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    font:system-ui, sans-serif;
+}
+.container{
+    display: flex;
+    min-height: 100vh;
+
+}
+
+.container-left {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex:2;
+    position: relative;
+    background-image: url("Assets/img.jpg");
+    background-position: center;
+    background-size: cover;
+
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.logo img{
+    width:100px;
+}
+
+[src="fakecloak.png"]{
+    width: 300px;
+}
+.container-right{
+    flex:3;
+    display: flex;
+    
+      
+}
