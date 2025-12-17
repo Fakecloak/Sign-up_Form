@@ -10,19 +10,69 @@
     <div class="container">
         <div class="container-left">
              <div class="logo"> 
-                <div class="image-text">
                     <img src="Assets/odin-lined.png" alt="odin">
-                    <img src="Assets/fakecloak.png" alt="fakecloak">
-                    <!-- Image credits:Halie West -->
-                </div>
+                    <h1>ODIN</h1>
              </div>
+             <p class="credits">Image credits: <span>Halie West</span> on <span>Unsplash</span></p>
         </div>
 
-        <div class="container-right">
-            <div>This project is intended to give you a chance to flex some of the new items you’ve been absorbing over the past few lessons. This time it’s a sign-up form for an imaginary service</div>
+        <div class="right-panel">
+            <div class="top-container">
+                <p class="para">This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.
+                Sign up now to get started.<p>     
+
+                <p class="cta"><em>You Know you want to.</em></p>
+            </div>
         
-            <div><Form></Form></div>
+            <div class="middle-container">
+                <p class="top">Let's Do this!</p>
+                <form action="#" method="post">
+
+                        <div class="first_row">
+                            <div class="field">
+                                <label for="first_name">First Name</label>
+                                <input type="text" id="first_name" name="first_name" >
+                            </div>
+                            <div class="field">
+                                <label for="last_name">Last Name</label>
+                                <input type="text" id="last_name" name="last_name">
+                            </div>
+                        </div>
+
+                        <div class="second_row">
+                            <div class="field">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" >
+                            </div>
+                            <div class="field">
+                                <label for="phone">Phone Number</label>
+                                <input type="phone" id="phone" name="phone" >
+                            </div>
+                        </div>  
+
+                        <div class="third_row">
+                            <div class="field">
+                                <label for="password">Password</label>
+                                <input type="password" id="password" name="password" >
+                            </div>
+                            <div class="field">
+                                <label for="confirm_password">Password</label>
+                                <input type="password" id="confirm_password" name="confirm_password">
+                            </div>
+                        </div>
+                         
+                </form>
+            </div>
+
+            <div class="bottom-container">
+                <div class="button">
+                <button type="submit">Create Account</button>
+                </div>
+
+                <p class="bottom-text">Already have an account? <a href="#">Log in</a>
+                </p>
+            </div>
         </div>
-</div>
+    </div>
 </body>
 </html>
